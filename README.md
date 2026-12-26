@@ -7,7 +7,7 @@ RBRB measures, per ISO week (Monday to Sunday, UTC), the share of development to
 ![RBRB](images/rbrb.svg)
 
 <!-- rbrb:latest -->
-Latest value: **10.15 %** (2026-W47, closed); **2.52 %** so far in 2026-W51 (the running week).
+Latest value: **2.06 %** (2026-W51, closed); **0.31 %** so far in 2026-W52 (the running week).
 <!-- /rbrb:latest -->
 
 ## The chart
