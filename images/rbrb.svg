@@ -24,8 +24,8 @@
 <circle class="dot" cx="392.0" cy="203.9" r="4"/>
 <circle class="dot" cx="448.0" cy="190.8" r="4"/>
 <circle class="dot" cx="504.0" cy="202.3" r="4"/>
-<line class="ln" x1="504.0" y1="202.3" x2="560.0" y2="203.8" stroke-width="1.5" stroke-dasharray="4 3"/>
-<circle class="hollow" cx="560.0" cy="203.8" r="5"/>
+<line class="ln" x1="504.0" y1="202.3" x2="560.0" y2="203.9" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle class="hollow" cx="560.0" cy="203.9" r="5"/>
 <polyline class="tg" points="280.0,146.4 336.0,146.4 392.0,146.4 448.0,146.4 504.0,146.4 560.0,146.4" fill="none" stroke-width="1.5" stroke-dasharray="2 3"/>
 <text class="hd" x="56" y="246" font-size="14" font-weight="bold">Ragon tasks landed per week</text>
 <line class="gr" x1="56" y1="340.0" x2="616" y2="340.0"/>
@@ -73,7 +73,7 @@
 <text class="hd vl" x="392.0" y="194.9" text-anchor="middle" font-size="12" font-weight="bold">0.01 %</text>
 <text class="hd vl" x="448.0" y="181.8" text-anchor="middle" font-size="12" font-weight="bold">2.06 %</text>
 <text class="hd vl" x="504.0" y="179.3" text-anchor="middle" font-size="12" font-weight="bold">0.27 %</text>
-<text class="hd vl" x="560.0" y="194.8" text-anchor="middle" font-size="12" font-weight="bold">0.02 % so far</text>
+<text class="hd vl" x="560.0" y="194.9" text-anchor="middle" font-size="12" font-weight="bold">0.01 % so far</text>
 <text class="hd" x="56" y="386" font-size="14" font-weight="bold">Quality band: revert rate (%), Ragon vs others</text>
 <line class="gr" x1="56" y1="560.0" x2="616" y2="560.0"/>
 <text class="tx" x="50" y="564.0" text-anchor="end">0</text>
