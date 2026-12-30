@@ -131,7 +131,7 @@
       "from": "2026-12-28",
       "to": "2027-01-03",
       "ragon_generated_tokens": 8966,
-      "other_generated_tokens": 69093956,
+      "other_generated_tokens": 156037928,
       "rbrb_share": 0.0001,
       "ragon_tasks": {"attempted": 0, "landed": 0},
       "commits": {"ragon": 0, "all": 11},
