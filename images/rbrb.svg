@@ -73,7 +73,7 @@
 <text class="hd vl" x="392.0" y="194.9" text-anchor="middle" font-size="12" font-weight="bold">0.01 %</text>
 <text class="hd vl" x="448.0" y="181.8" text-anchor="middle" font-size="12" font-weight="bold">2.06 %</text>
 <text class="hd vl" x="504.0" y="179.3" text-anchor="middle" font-size="12" font-weight="bold">0.27 %</text>
-<text class="hd vl" x="560.0" y="195.0" text-anchor="middle" font-size="12" font-weight="bold">0.01 % so far</text>
+<text class="hd vl" x="560.0" y="195.0" text-anchor="middle" font-size="12" font-weight="bold">0.00 % so far</text>
 <text class="hd" x="56" y="386" font-size="14" font-weight="bold">Quality band: revert rate (%), Ragon vs others</text>
 <line class="gr" x1="56" y1="560.0" x2="616" y2="560.0"/>
 <text class="tx" x="50" y="564.0" text-anchor="end">0</text>
